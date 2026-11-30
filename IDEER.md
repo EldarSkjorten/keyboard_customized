@@ -69,6 +69,8 @@ Adresse: …/keyboard_customized/sandkasse/
 19. **«Hold»-modus for pads:** lyd bare mens fingeren ligger på (i tillegg til av/på). Nytte: liten–middels · Innsats: liten.
 20. **Metronom med valgfritt tempo.** Brukerens ønske (bekreftet 30.11.2026).
     - Velge tempo (BPM), f.eks. med glidebryter og/eller «tapp tempo»; start/stopp med én knapp.
+    - **Tapp tempo med pad-knapp** (brukerens ønske, 30.11.2026): tappe inn tempoet på en stor knapp i pad-raden.
+      Å avklare: egen pad-knapp for tempo, eller at tempoet hentes fra hvordan du slår an akkord-padsene?
     - Å avklare: taktart med trykk på 1-slaget (2/4, 3/4, 4/4)? Blinkende lys i tillegg til lyd?
       Egen lydstyrke? Skal klikket høres i høyttaleren til publikum?
     - Henger sammen med 13 (rette opp rytmen) og 23 (noteverdier): et kjent tempo gjør det mulig å regne ut noteverdier.
