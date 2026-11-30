@@ -1,7 +1,7 @@
 # Ideer og oppgaver – samlet liste
 
 Alle ideer til retting og videreutvikling, samlet ett sted, så de kan vurderes samlet neste gang.
-Sist oppdatert: 22. november 2026 (etter visuell 0.3.3).
+Sist oppdatert: 30. november 2026 (etter visuell 0.3.3).
 
 Nummerene er faste (bruk dem når vi snakker om dem, f.eks. «idé 9»). Nye ideer får neste ledige nummer.
 Vurderingen (nytte / innsats) er et forslag fra Claude og kan overprøves.
@@ -73,6 +73,17 @@ Adresse: …/keyboard_customized/sandkasse/
 
 21. **Glissando:** gli med fingeren over tangentene gir nye toner (valg ja/nei). I dag gir bare nye trykk nye toner.
     Nytte: liten–middels · Innsats: liten–middels.
+27. **Spille med datatastaturet (sandkassa):** et godt system for å spille pianoet med tastaturet på en datamaskin
+    (og på iPad med tastatur, f.eks. Magic Keyboard). Brukerens ønske, 30.11.2026.
+    - Først: sjekk hvordan Soundtrap gjør det, og om det passer her eller må justeres. Ikke sjekket ennå.
+    - Ting å avklare/ta hensyn til:
+      - Bruk tastenes plassering (`KeyboardEvent.code`), ikke bokstaven, så det virker likt med norsk tastatur (Æ, Ø, Å).
+      - Oktav opp/ned, og hvordan det henger sammen med tangentområdet og transponeringen (+4).
+      - Taster for Sustain og pads?
+      - Ignorer gjentatte signaler når en tast holdes inne; slipp tonen når tasten slippes.
+      - Kollisjon med taster som allerede brukes: piltaster, mellomrom og PageDown/PageUp (presentasjonsklikker) i «Bilder».
+      - Vise hvilke taster som spiller hvilke toner (f.eks. små bokstaver på tangentene, kan slås av).
+    Nytte: middels–høy (øving og forberedelse på PC/Mac) · Innsats: middels.
 
 ## Generelt
 
